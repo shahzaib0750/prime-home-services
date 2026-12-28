@@ -448,7 +448,7 @@ function Home() {
           border-radius: 12px;
           background:
             linear-gradient(0deg, rgba(4,18,29,.2), transparent),
-            url('/public/images/Faisal Mosque at Twilight.png') center/cover;
+            url('/images/Faisal Mosque at Twilight.png') center/cover;
         }
 
         .about-glass {
